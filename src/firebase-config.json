@@ -1,11 +1,7 @@
 {
-  "projectId": "dongne-pharmacy-test-261202",
-  "appId": "1:226638734349:web:397c54a8286696404d2144",
-  "databaseURL": "https://dongne-pharmacy-test-261202-default-rtdb.asia-southeast1.firebasedatabase.app",
-  "storageBucket": "dongne-pharmacy-test-261202.firebasestorage.app",
-  "apiKey": "AIzaSyCLmkrhvQXjAOrbujGvHG9UwOk11riM5lc",
-  "authDomain": "dongne-pharmacy-test-261202.firebaseapp.com",
-  "messagingSenderId": "226638734349",
-  "projectNumber": "226638734349",
-  "version": "2"
+  "apiKey": "AIzaSyCp33Bymek42hChV9SCfRMxpy4qbKefTQE",
+  "authDomain": "tester-264505.firebaseapp.com",
+  "projectId": "tester-264505",
+  "appId": "1:1087263798958:web:897966fd13e4d905d8df3f",
+  "databaseURL": "https://tester-264505-default-rtdb.asia-southeast1.firebasedatabase.app"
 }

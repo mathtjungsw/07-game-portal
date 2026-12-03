@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test:rules": "node --test test/firestore.test.mjs"
+    "test:rules": "node --test test/database.test.mjs"
   },
   "dependencies": {
     "firebase": "13.4.0",

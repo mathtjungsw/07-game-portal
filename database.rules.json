@@ -1,0 +1,35 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "portalBoards": {
+      "$category": {
+        "proposals": {
+          ".indexOn": ["createdAt"],
+          ".read": "($category === 'idea' || $category === 'upload') && query.orderByChild === 'createdAt' && query.limitToLast > 0 && query.limitToLast <= 16",
+          "$id": {
+            ".read": "$category === 'idea' || $category === 'upload'",
+            ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && ($category === 'idea' || $category === 'upload') && $id.matches(/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/) && !data.exists() && newData.exists() && newData.parent().parent().parent().parent().child('portalPostLimits').child(auth.uid).child('category').val() === $category && newData.parent().parent().parent().parent().child('portalPostLimits').child(auth.uid).child('postId').val() === $id && newData.parent().parent().parent().parent().child('portalPostLimits').child(auth.uid).child('createdAt').val() === now",
+            ".validate": "newData.hasChildren(['nickname', 'title', 'body', 'createdAt']) && ($category === 'upload' ? newData.hasChild('link') : !newData.hasChild('link'))",
+            "nickname": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 24" },
+            "title": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 80" },
+            "body": { ".validate": "newData.isString() && newData.val().length >= 5 && newData.val().length <= 1500" },
+            "link": { ".validate": "newData.isString() && newData.val().length <= 500 && newData.val().matches(/^https:\\/\\/[^\\/@?# ]+([\\/?#].*)?$/)" },
+            "createdAt": { ".validate": "newData.isNumber() && newData.val() === now" },
+            "$other": { ".validate": false }
+          }
+        }
+      }
+    },
+    "portalPostLimits": {
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'google.com' && newData.exists() && (!data.exists() || now >= data.child('createdAt').val() + 30000)",
+        ".validate": "newData.hasChildren(['category', 'postId', 'createdAt']) && !root.child('portalBoards').child(newData.child('category').val()).child('proposals').child(newData.child('postId').val()).exists() && newData.parent().parent().child('portalBoards').child(newData.child('category').val()).child('proposals').child(newData.child('postId').val()).child('createdAt').val() === now",
+        "category": { ".validate": "newData.val() === 'idea' || newData.val() === 'upload'" },
+        "postId": { ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/)" },
+        "createdAt": { ".validate": "newData.isNumber() && newData.val() === now" },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

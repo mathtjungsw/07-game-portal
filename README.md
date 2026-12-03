@@ -10,16 +10,16 @@
 
 ## Firebase
 
-기존 Firebase 프로젝트 `dongne-pharmacy-test-261202`의 Google 로그인과 포털 전용 Firestore를 사용합니다. 포털이 사용하는 컬렉션은 `portalBoards`, `portalPostLimits`입니다. 약국은 같은 프로젝트의 Realtime Database를 사용합니다.
+Firebase 프로젝트 `tester-264505`의 표시 이름은 **07 Game Portal**입니다. 이 프로젝트의 Google 로그인과 포털 전용 Realtime Database를 사용합니다. 게시글은 `portalBoards`, 작성 간격 기록은 `portalPostLimits`에 저장합니다. 기존 Datastore는 보존합니다.
 
 방문자는 게시판에서 최근 글을 15개씩 볼 수 있습니다. 공개 글에는 닉네임, 제목, 본문, 링크, 등록 시간만 저장합니다. 작성 간격 확인에 필요한 Google 로그인 식별자는 별도의 비공개 경로를 사용합니다.
 
-포털 규칙을 배포할 때는 `firebase deploy --only firestore:rules --project dongne-pharmacy-test-261202`를 실행합니다.
+포털 규칙을 배포할 때는 `firebase deploy --only database --project tester-264505`를 실행합니다. 공개 주소는 GitHub Pages를 계속 사용합니다. 이전 주소에서 로그인한 방문자는 새 Firebase 프로젝트에서 Google 계정으로 다시 로그인합니다.
 
 ### 로컬 확인
 
 ```sh
-firebase emulators:exec --only firestore --project demo-game-portal-07 "npm run test:rules"
+firebase emulators:exec --only database --project demo-game-portal-07 "npm run test:rules"
 ```
 
-화면에서 글쓰기를 시험할 때는 `demo-game-portal-07`로 Auth와 Firestore 에뮬레이터를 시작하고, `VITE_EMULATOR=1`을 설정한 뒤 `npm run dev`로 개발 서버를 엽니다.
+화면에서 글쓰기를 시험할 때는 `demo-game-portal-07`로 Auth와 Realtime Database 에뮬레이터를 시작하고, `VITE_EMULATOR=1`을 설정한 뒤 `npm run dev`로 개발 서버를 엽니다.
