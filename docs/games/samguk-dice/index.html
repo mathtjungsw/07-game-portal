@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#172722"><meta name="description" content="위·촉·오의 장수와 함께하는 턴제 주사위 전략 게임. 병력을 배치하고 강과 산을 넘어 천하를 통일하세요.">
+ <title>삼국 · 주사위 천하</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23172722'/%3E%3Cpath d='M32 8 54 22 47 49 17 49 10 22Z' fill='none' stroke='%23d9ba7a' stroke-width='3'/%3E%3Ctext x='32' y='39' text-anchor='middle' fill='%23d9ba7a' font-size='25'%3E三%3C/text%3E%3C/svg%3E">
+ <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="layout.css">
+</head>
+<body>
+ <header class="topbar">
+  <a href="#" class="brand" aria-label="삼국 주사위 천하 홈"><span class="brand-mark">三</span><span>삼국 <i>·</i> 주사위 천하<small>THREE KINGDOMS · DICE OF DESTINY</small></span></a>
+  <nav aria-label="게임 메뉴"><button class="nav-item active" id="map-tab">전장<span>01</span></button><button class="nav-item" id="roster-button">장수도감<span>02</span></button><button class="nav-item" id="rules-button">게임 규칙<span>03</span></button><button class="nav-item" id="history-button">전황<span>04</span></button></nav>
+  <div class="top-right"><span class="save-indicator" id="save-status">기록 준비</span><button class="icon-button" id="sound-button" aria-label="전투 소리 켜기" title="전투 소리 켜기">♪</button><button class="icon-button" id="new-button" aria-label="새 게임" title="새 게임">↻</button></div>
+ </header>
+ <main class="app-shell">
+  <section class="war-room">
+   <div class="campaign-heading"><div><p class="eyebrow">THE THREE KINGDOMS CAMPAIGN</p><h1>천하, 주사위에 달리다<span class="seal">天下</span></h1><p class="heading-description">한 번의 선택. 수많은 가능성. 당신의 깃발로 천하를 물들이세요.</p></div><div class="scenario-pill"><span class="live-dot"></span>삼국 집결 <span class="muted">/</span> 가상 시나리오</div></div>
+   <div id="kingdom-summary" class="kingdom-summary" aria-label="세력 현황"></div>
+   <div class="map-panel">
+    <div class="map-topline"><div><span class="tiny-label">STRATEGIC MAP</span><span class="map-title">천하 전도</span></div><div class="map-options"><button id="route-toggle" class="chip" aria-pressed="true">이동 경로</button><button id="terrain-toggle" class="chip active" aria-pressed="true">지형 표시</button></div></div>
+    <div class="map-canvas" id="map-container"><svg id="world-map" viewBox="75 30 1030 730" role="group" aria-label="중국 전역의 27개 영토. 영토를 선택해 병력을 확인하세요."></svg><div class="map-caption"><span class="compass">✥<small>북</small></span><div>중원과 강동, 그리고 서촉<small>도시의 위치와 이동 경로를 간략화한 전략 지도</small></div></div></div>
+    <div class="map-bottomline"><div class="terrain-legend"><span><i class="legend-line"></i>평야</span><span><i class="legend-line river"></i>도하 −20%</span><span><i class="legend-mountain">△</i>산길 −30%</span></div><span id="map-instruction">영토를 선택하면 진군할 수 있는 경로가 표시됩니다.</span><span class="mobile-map-tip">↔ 지도를 좌우로 밀어 이동하세요</span></div>
+   </div>
+   <section class="chronicle"><div class="section-heading"><h2>전장의 기록 <span>WAR CHRONICLE</span></h2><span id="chronicle-count">첫 번째 장</span></div><div id="log-list" aria-live="polite"></div></section>
+  </section>
+  <aside class="command-panel"><div class="turn-header"><div class="eyebrow">YOUR COMMAND</div><div class="turn-title"><h2 id="player-title">촉의 군령</h2><span id="round-label">제 1 턴</span></div><div class="turn-status" id="turn-status"><span class="live-dot"></span>출정을 기다리고 있습니다</div></div><div class="command-scroll" id="command-content"></div><div class="command-footer"><div id="command-action" class="command-action" aria-live="polite"></div><div class="command-buttons"><button class="primary-button" id="attack-button" disabled>목적지를 선택하세요 <span>→</span></button><button class="turn-end-button" id="end-turn">턴 종료</button></div><p id="turn-hint">각 영토는 자기 차례에 병사 1명을 충원합니다.</p></div></aside>
+ </main>
+ <div class="toast" id="toast" role="status"></div>
+ <dialog id="modal"><div id="modal-content"></div></dialog>
+ <script type="module" src="app.js"></script>
+</body>
+</html>

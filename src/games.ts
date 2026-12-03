@@ -1,0 +1,63 @@
+export const statusLabels = {
+  online: "서버 운영 중",
+  test: "테스트 서버",
+  offline: "서버 없이 플레이",
+  closed: "서버 운영 종료",
+} as const;
+
+export type GameStatus = keyof typeof statusLabels;
+
+export type Game = {
+  id: string;
+  title: string;
+  genre: string;
+  description: string;
+  status: GameStatus;
+  date: string;
+  dateLabel: string;
+  image: string;
+  href: string;
+  action: string;
+  note?: string;
+};
+
+export const games: Game[] = [
+  {
+    id: "pharmacy", title: "동네약국 3D", genre: "경영 · 모바일",
+    description: "나만의 약국을 열고, 손님 상담부터 약장 정리와 재고 발주까지 맡아 보세요.",
+    status: "test", date: "2026-12-02", dateLabel: "테스트 공개",
+    image: "images/pharmacy.webp", href: "https://mathtjungsw.github.io/neighborhood-pharmacy-test/", action: "테스트 플레이",
+  },
+  {
+    id: "janbul", title: "잔불", genre: "방치형 · 모바일",
+    description: "성냥으로 작은 불을 지피고 연료를 모으세요. 잠시 자리를 비워도 불은 타오릅니다.",
+    status: "online", date: "2026-11-28", dateLabel: "개발 기록",
+    image: "images/janbul.webp", href: "https://mathtjungsw.github.io/janbul-campfire/", action: "게임 열기",
+  },
+  {
+    id: "harborline", title: "하버라인", genre: "도시 경영 · 온라인",
+    description: "작은 마을에서 현대 도시까지 키워 보세요. 친구들의 도시와 교역하고 공동 연구를 할 수 있어요.",
+    status: "online", date: "2026-11-20", dateLabel: "개발 화면 기록", note: "2026.11.25 정식 서버",
+    image: "images/harborline.webp", href: "https://harborline-restart-20261125.web.app/", action: "게임 열기",
+  },
+  {
+    id: "samguk-online", title: "삼국 · 함께 천하", genre: "전략 · 온라인",
+    description: "친구들과 같은 전장에서 겨룬 삼국지 게임입니다. 시즌 1~5 우승자와 점령 지도를 볼 수 있어요.",
+    status: "closed", date: "2026-10-27", dateLabel: "개발 기록", note: "2026.11.05 운영 종료",
+    image: "images/samguk-online.webp", href: "https://mathtjungsw.github.io/samguk-together/", action: "시즌 기록 보기",
+  },
+  {
+    id: "windward", title: "바람의 항로", genre: "탐험 · 온라인",
+    description: "실제 세계지도를 따라 항구와 내륙 도시를 발견하고, 특산물을 거래하는 항해 게임입니다.",
+    status: "online", date: "2026-10-23", dateLabel: "개발 기록",
+    image: "images/windward.jpg", href: "https://mathtjungsw.github.io/windward/", action: "게임 열기",
+  },
+  {
+    id: "dice", title: "삼국 · 주사위 천하", genre: "전략 · 1인",
+    description: "위·촉·오 중 한 세력을 골라 병력을 편성하고, 주사위 전투로 영토를 넓히세요.",
+    status: "offline", date: "2026-10-23", dateLabel: "개발 기록",
+    image: "images/dice.jpg", href: import.meta.env.BASE_URL + "games/samguk-dice/index.html", action: "혼자 플레이",
+  },
+];
+
+export const featuredGame = games.find((game) => game.id === "harborline")!;
