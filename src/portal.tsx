@@ -1,4 +1,4 @@
-import { CalendarDays, Dice5, ExternalLink, FerrisWheel, Gamepad2, Lightbulb, MessageSquare, Plus, Search, Upload, X } from "lucide-react";
+import { CalendarDays, Dice5, ExternalLink, Gamepad2, Lightbulb, MessageSquare, Plus, Search, Upload, X } from "lucide-react";
 import { type FormEvent, useEffect, useRef, useState } from "react";
 import { featuredGame, type Game, games, type GameStatus, statusLabels } from "./games";
 import type { Category, Feed } from "./board";
@@ -89,11 +89,6 @@ export function Portal() {
             {shown.map((game) => <GameCard game={game} key={game.id} />)}
           </div>
           {shown.length === 0 && <p className="empty games-empty" role="status">조건에 맞는 게임이 없습니다.</p>}
-          <aside className="planned">
-            <span className="planned-icon"><FerrisWheel size={26} aria-hidden="true" /></span>
-            <div><h3>놀이공원 경영 게임</h3><p>놀이기구를 배치하고 공원을 운영하는 경영 게임 아이디어입니다.</p></div>
-            <div className="planned-meta"><span>기획 단계</span><time dateTime="2026-12-03">2026.12.03 제안 기록</time></div>
-          </aside>
         </section>
 
         <ProposalBoard />

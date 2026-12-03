@@ -23,6 +23,12 @@ export type Game = {
 
 export const games: Game[] = [
   {
+    id: "block-park", title: "나의 놀이공원", genre: "놀이공원 경영 · 3D",
+    description: "회전목마와 바이킹을 설치하고 길과 가게를 배치해 보세요. 대기열을 관리하고 다른 사람의 공원도 구경할 수 있어요.",
+    status: "online", date: "2026-12-03", dateLabel: "공개",
+    image: "images/block-park.png", href: "https://helloworldtest-264505.web.app/", action: "게임 열기",
+  },
+  {
     id: "pharmacy", title: "동네약국 3D", genre: "경영 · 모바일",
     description: "나만의 약국을 열고, 손님 상담부터 약장 정리와 재고 발주까지 맡아 보세요.",
     status: "test", date: "2026-12-02", dateLabel: "테스트 공개",

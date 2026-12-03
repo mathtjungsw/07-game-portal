@@ -95,12 +95,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .game-note { color: #645b75; font-size: .875rem; margin-top: 3px; padding-left: 21px; }
 .game-action { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 42px; margin-top: 13px; padding: 7px 11px; border: 1px solid #ede7f9; border-radius: 8px; background: #f7f4ff; color: #5130ba; font-size: .92rem; font-weight: 800; }
 .game-action:hover { background: #eae2ff; border-color: #dfd0ff; }
-.planned { display: flex; align-items: center; gap: 15px; margin-top: 19px; padding: 16px 19px; border: 1px dashed #d8ccef; border-radius: 14px; background: #f2edf9; }
-.planned-icon { display: grid; place-items: center; width: 47px; height: 47px; flex: 0 0 auto; color: #6343c8; background: #e9dfff; border-radius: 12px; }
-.planned h3 { font-size: 1.06rem; }
-.planned p { margin-top: 3px; color: var(--muted); }
-.planned-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: end; gap: 8px 12px; margin-left: auto; color: #615773; font-size: .875rem; }
-.planned-meta span { color: #5b35c6; background: #eae1fc; border-radius: 999px; padding: 4px 9px; font-weight: 800; }
 
 .board { margin-block: 53px 64px; }
 .account-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
@@ -165,9 +159,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   .game-grid { gap: 12px; }
   .game-info { padding: 12px; }
   .game-info h3 { font-size: 1.15rem; }
-  .planned { align-items: start; flex-wrap: wrap; gap: 10px; padding: 13px; }
-  .planned > div:first-of-type { width: calc(100% - 57px); }
-  .planned-meta { margin-left: 57px; justify-content: start; }
   .board { margin-block: 40px 42px; }
   .board-tabs button { flex: 1; padding: 8px; font-size: .875rem; }
   .board-help, .post-list { padding-inline: 13px; }
