@@ -9,7 +9,7 @@ export type Feed = { posts: Post[]; next: QueryDocumentSnapshot | null };
 export type Proposal = Pick<Post, "id" | "nickname" | "title" | "body"> & { category: Category; link: string };
 
 const app = initializeApp(import.meta.env.DEV && import.meta.env.VITE_EMULATOR === "1"
-  ? { projectId: "demo-game-portal-07", apiKey: "demo-game-portal-07", appId: "demo-game-portal-07" }
+  ? { projectId: "demo-game-portal-07", apiKey: "demo-game-portal-07", appId: "demo-game-portal-07", authDomain: "demo-game-portal-07.firebaseapp.com" }
   : config);
 const auth = getAuth(app);
 const db = getFirestore(app);
