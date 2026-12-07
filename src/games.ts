@@ -23,6 +23,12 @@ export type Game = {
 
 export const games: Game[] = [
   {
+    id: "touchline", title: "터치라인", genre: "축구 구단 운영 · 온라인",
+    description: "선수 카드를 모아 라인업과 전술을 짜고, 친구들과 2D 경기를 관전하며 시즌 우승에 도전해 보세요.",
+    status: "test", date: "2026-12-06", dateLabel: "테스트 공개",
+    image: "images/touchline.jpg", href: "https://mathtjungsw.github.io/touchline-football/", action: "테스트 플레이",
+  },
+  {
     id: "block-park", title: "나의 놀이공원", genre: "놀이공원 경영 · 3D",
     description: "회전목마와 바이킹을 설치하고 길과 가게를 배치해 보세요. 대기열을 관리하고 다른 사람의 공원도 구경할 수 있어요.",
     status: "online", date: "2026-12-03", dateLabel: "공개",
