@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071932"/><stop offset="1" stop-color="#115478"/></linearGradient>
+<radialGradient id="ball" cx=".3" cy=".3" r=".72"><stop stop-color="white"/><stop offset=".7" stop-color="#f7f4e9"/><stop offset="1" stop-color="#b0c6d5"/></radialGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0H800V400H0Z"/>
+<path fill="#ffffff0d" d="M80 400 430 0h90L170 400zm160 0L590 0h250L490 400z"/>
+<g transform="translate(633 198) rotate(-28)">
+<circle r="135" cy="15" opacity=".24"/><circle r="135" fill="url(#ball)"/>
+<path d="M-82-107Q10 0-82 107M82-107Q-10 0 82 107" stroke="#ba303d" stroke-width="3" fill="none"/>
+<path d="M-82-107Q10 0-82 107M82-107Q-10 0 82 107" stroke="#ba303d" stroke-width="18" stroke-dasharray="4 9" fill="none"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="900" transform="skewX(-10)">
+<text x="94" y="158" font-size="26" letter-spacing="6" fill="#6ce5d5">KBO MANAGER</text>
+<text x="88" y="246" font-size="83" textLength="405" lengthAdjust="spacingAndGlyphs" fill="#fff">BASELINE</text>
+<path fill="#6ce5d5" d="M94 267h396L94 279z"/>
+</g></svg>

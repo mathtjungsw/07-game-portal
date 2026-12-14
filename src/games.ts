@@ -14,6 +14,7 @@ export type Game = {
   genre: string;
   description: string;
   status: GameStatus;
+  statusLabel?: string;
   date: string;
   dateLabel: string;
   image: string;
@@ -23,6 +24,13 @@ export type Game = {
 };
 
 export const games: Game[] = [
+  {
+    creator: "정승원",
+    id: "baseline", title: "베이스라인", genre: "KBO 야구 구단 운영 · 온라인",
+    description: "KBO 선수 카드로 9명의 타순과 선발 로테이션을 짜세요. 친구들과 리그를 치르며 경기 중 직접 작전을 지시할 수 있어요.",
+    status: "test", date: "2026-12-14", dateLabel: "테스트 공개",
+    image: "images/baseline.svg", href: "https://baseline-friends.vercel.app/", action: "테스트 플레이",
+  },
   {
     creator: "김동준",
     id: "protect-the-empire", title: "제국을 지켜라", genre: "실시간 전략 · 최대 8인",
@@ -35,8 +43,8 @@ export const games: Game[] = [
     creator: "정승원",
     id: "touchline", title: "터치라인", genre: "축구 구단 운영 · 온라인",
     description: "선수 카드를 모아 라인업과 전술을 짜고, 친구들과 2D 경기를 관전하며 시즌 우승에 도전해 보세요.",
-    status: "test", date: "2026-12-06", dateLabel: "테스트 공개",
-    image: "images/touchline.jpg", href: "https://mathtjungsw.github.io/touchline-football/", action: "테스트 플레이",
+    status: "online", statusLabel: "정식 서버", date: "2026-12-06", dateLabel: "최초 테스트 공개",
+    image: "images/touchline.jpg", href: "https://mathtjungsw.github.io/touchline-football/", action: "게임 열기",
   },
   {
     creator: "정승원",

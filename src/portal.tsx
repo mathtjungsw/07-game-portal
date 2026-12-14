@@ -7,8 +7,8 @@ const filters = [
   ["all", "전체"], ["online", "운영 중"], ["test", "테스트"], ["offline", "싱글 플레이"], ["closed", "운영 종료"],
 ] as const;
 
-function Status({ status }: { status: GameStatus }) {
-  return <span className={"badge " + status}><span aria-hidden="true" />{statusLabels[status]}</span>;
+function Status({ status, label }: { status: GameStatus; label?: string }) {
+  return <span className={"badge " + status}><span aria-hidden="true" />{label ?? statusLabels[status]}</span>;
 }
 
 function GameCard({ game }: { game: Game }) {
@@ -16,7 +16,7 @@ function GameCard({ game }: { game: Game }) {
     <article className={"game-card game-" + game.id}>
       <div className="game-art">
         <img src={import.meta.env.BASE_URL + game.image} alt="" loading="lazy" />
-        <Status status={game.status} />
+        <Status status={game.status} label={game.statusLabel} />
       </div>
       <div className="game-info">
         <p className="genre">{game.genre}</p>
@@ -76,7 +76,7 @@ export function Portal() {
               <h2 id="games-title">게임 목록 <span>{games.length}</span></h2>
               <p>게임을 골라 플레이하거나 지난 시즌 기록을 살펴보세요.</p>
             </div>
-            <span className="status-date">운영 상태 기준 <time dateTime="2026-12-03">2026.12.03</time></span>
+            <span className="status-date">운영 상태 기준 <time dateTime="2026-12-14">2026.12.14</time></span>
           </div>
           <div className="game-toolbar">
             <div className="segmented" role="group" aria-label="게임 운영 상태">
