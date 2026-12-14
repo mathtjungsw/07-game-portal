@@ -89,6 +89,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .game-info { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 17px 18px 16px; }
 .genre { color: #5a3cbb; font-size: .875rem; font-weight: 740; }
 .game-info h3 { margin-top: 4px; font-size: 1.42rem; }
+.game-creator { margin-top: 4px; color: #645b75; font-size: .875rem; }
 .game-description { margin: 8px 0 15px; color: #514b62; }
 .game-date { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; color: #615a73; font-size: .875rem; margin-top: auto; }
 .game-date time { color: #4e465f; font-variant-numeric: tabular-nums; }

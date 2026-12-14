@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#131932"/><stop offset=".65" stop-color="#994957"/><stop offset="1" stop-color="#ffbf70"/></linearGradient>
+<g id="tower"><path fill="#211d37" d="M-34 0h68l-6-134 9-12v-26h-14v12H8v-12H-8v12h-15v-12h-14v26l9 12Z"/><path fill="#ffc46a" d="M-5-95v-18l5-7 5 7v18zM-5-50v-18l5-7 5 7v18z"/><path fill="#b12a40" d="M0-172v-68l79 17-30 7 19 14-66-10v40z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v400H0z"/>
+<circle fill="#ffda89" cx="400" cy="240" r="157"/>
+<path fill="#66334a" d="M0 180l100 80 65-46 178 112 158-55 118-88 34 29 78-99 69 87v200H0z"/>
+<path fill="#211d37" d="M210 350V245h125v-64l65-105 65 105v64h125v105z"/>
+<use href="#tower" transform="translate(310 330) scale(1.13)"/><use href="#tower" transform="translate(490 330) scale(1.13)"/>
+<use href="#tower" transform="translate(205 367) scale(.82)"/><use href="#tower" transform="translate(595 367) scale(.82)"/>
+<path fill="#ffbd55" d="M375 330v-60q0-26 25-39 25 13 25 39v60zM377 178l13 8 10-17 10 17 13-8-5 23h-36z"/>
+<path fill="#11152a" d="M0 265l108 50 83-19 101 31 108-14 140 22 133-55 45 16 82-64v168H0z"/>
+<text x="400" y="373" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="35" letter-spacing="5" fill="#ffe2a4">PROTECT THE EMPIRE</text>
+</svg>

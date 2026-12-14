@@ -21,6 +21,7 @@ function GameCard({ game }: { game: Game }) {
       <div className="game-info">
         <p className="genre">{game.genre}</p>
         <h3>{game.title}</h3>
+        <p className="game-creator">제작 by {game.creator}</p>
         <p className="game-description">{game.description}</p>
         <div className="game-date"><CalendarDays size={15} aria-hidden="true" /> {game.dateLabel} <time dateTime={game.date}>{game.date.replaceAll("-", ".")}</time></div>
         {game.note && <p className="game-note">{game.note}</p>}
@@ -36,7 +37,7 @@ export function Portal() {
   const shown = games.filter((game) => {
     const query = search.trim().toLocaleLowerCase("ko");
     return (filter === "all" || filter === game.status) &&
-      (game.title + " " + game.genre + " " + game.description).toLocaleLowerCase("ko").includes(query);
+      (game.title + " " + game.creator + " " + game.genre + " " + game.description).toLocaleLowerCase("ko").includes(query);
   });
 
   return (
