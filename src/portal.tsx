@@ -76,7 +76,7 @@ export function Portal() {
               <h2 id="games-title">게임 목록 <span>{games.length}</span></h2>
               <p>게임을 골라 플레이하거나 지난 시즌 기록을 살펴보세요.</p>
             </div>
-            <span className="status-date">운영 상태 기준 <time dateTime="2026-12-14">2026.12.14</time></span>
+            <span className="status-date">운영 상태 기준 <time dateTime="2026-12-15">2026.12.15</time></span>
           </div>
           <div className="game-toolbar">
             <div className="segmented" role="group" aria-label="게임 운영 상태">

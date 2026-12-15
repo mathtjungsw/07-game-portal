@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+<defs>
+<pattern id="grid" width="68" height="68" patternUnits="userSpaceOnUse"><path d="M0 68V0H68" fill="none" stroke="#583111" stroke-width="3"/></pattern>
+<radialGradient id="b" cx=".32" cy=".25" r=".72"><stop stop-color="#525963"/><stop offset="1" stop-color="#080910"/></radialGradient>
+<radialGradient id="w" cx=".32" cy=".25" r=".78"><stop stop-color="white"/><stop offset=".68" stop-color="#fff9ed"/><stop offset="1" stop-color="#b9b3ab"/></radialGradient>
+</defs>
+<path fill="#efbb70" d="M0 0H800V400H0z"/>
+<g transform="translate(400 200) rotate(-12)">
+<path fill="url(#grid)" d="M-520-320h1040v640H-520z"/>
+<g transform="translate(0 0)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(68 0)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(68 -68)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(136 0)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(136 -68)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(136 68)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(0 68)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(204 -68)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(-68 68)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(-136 136)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(0 -136)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(68 136)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(272 0)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(204 -136)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(-272 -136)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(-204 0)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g><g transform="translate(340 68)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#b)"/></g><g transform="translate(0 136)"><circle cy="5" r="33" opacity=".24"/><circle r="32" fill="url(#w)"/></g>
+</g>
+<rect x="44" y="134" width="284" height="132" rx="10" fill="#173c36"/>
+<text x="186" y="199" font-family="sans-serif" text-anchor="middle" font-size="43" font-weight="bold" fill="#fff7dd">대국 연습실</text>
+<text x="186" y="240" font-family="sans-serif" text-anchor="middle" font-size="23" fill="#ffda96">바둑 · 장기 · 오목</text></svg>

@@ -25,6 +25,13 @@ export type Game = {
 
 export const games: Game[] = [
   {
+    creator: "백승욱",
+    id: "baduk-room", title: "대국 연습실", genre: "바둑 · 장기 · 오목",
+    description: "컴퓨터와 바둑, 장기, 오목을 두며 실력을 키워 보세요. 바둑은 13줄과 19줄 중 하나를 고르고 18급부터 1급까지 상대 급수를 정할 수 있어요.",
+    status: "online", date: "2026-12-15", dateLabel: "포털 등록",
+    image: "images/baduk-room.svg", href: "https://babadodokk.vercel.app/", action: "게임 열기",
+  },
+  {
     creator: "정승원",
     id: "baseline", title: "베이스라인", genre: "KBO 야구 구단 운영 · 온라인",
     description: "KBO 선수 카드로 9명의 타순과 선발 로테이션을 짜세요. 친구들과 리그를 치르며 경기 중 직접 작전을 지시할 수 있어요.",
