@@ -25,6 +25,13 @@ export type Game = {
 
 export const games: Game[] = [
   {
+    creator: "정승원",
+    id: "defense07", title: "07수비대", genre: "협동 디펜스 · 5인",
+    description: "이름과 구역을 고르면 다섯 명이 모일 때 자동으로 시작합니다. 성벽으로 적을 유도하고 친구의 방어탑을 수리하며 28번의 침공을 막아 보세요.",
+    status: "test", date: "2026-12-19", dateLabel: "테스트 공개",
+    image: "images/defense07.png", href: "https://defense07-test.vercel.app/#294acffd7c1767ee41", action: "수비대 참가",
+  },
+  {
     creator: "백승욱",
     id: "baduk-room", title: "대국 연습실", genre: "바둑 · 장기 · 오목",
     description: "컴퓨터와 바둑, 장기, 오목을 두며 실력을 키워 보세요. 바둑은 13줄과 19줄 중 하나를 고르고 18급부터 1급까지 상대 급수를 정할 수 있어요.",
